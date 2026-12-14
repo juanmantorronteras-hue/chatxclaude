@@ -1,0 +1,41 @@
+name: Memoria compartida - sincronizar y comprobar
+
+# Gratis: repositorio público → minutos de Actions ilimitados.
+on:
+  schedule:
+    - cron: "41 */6 * * *"   # cada 6 h
+  push:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: memoria
+  cancel-in-progress: false
+
+jobs:
+  memoria:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Comprobar que no hay secretos ni datos personales
+        run: python3 scripts/comprobar_secretos.py
+      - name: Sincronizar desde los repositorios de los proyectos
+        if: github.event_name != 'push' || contains(join(github.event.commits.*.modified, ','), 'sync/') || contains(join(github.event.commits.*.added, ','), 'sync/')
+        env:
+          SYNC_READ_TOKEN: ${{ secrets.SYNC_READ_TOKEN }}
+        run: python3 scripts/sincronizar.py
+      - name: Comprobar lo generado y guardarlo
+        run: |
+          python3 scripts/comprobar_secretos.py
+          git config user.name "memoria-bot"
+          git config user.email "memoria-bot@users.noreply.github.com"
+          git add auto
+          git diff --cached --quiet && echo "Sin cambios" && exit 0
+          git commit -m "auto: sincronización $(date -u +%F' '%H:%M)"
+          for i in 1 2 3; do git pull --rebase && git push && break; sleep 5; done

@@ -1,0 +1,21 @@
+{
+  "_ayuda": "Repositorios que el robot lee con SYNC_READ_TOKEN (solo lectura). Añade aquí proyectos nuevos. 'copiar' son archivos sin datos privados que se copian tal cual; 'conteos' son CSV de los que solo se publica el recuento de una columna.",
+  "fuentes": [
+    {
+      "nombre": "leeluz",
+      "repo": "juanmantorronteras-hue/leeluz",
+      "rama": "main",
+      "copiar": ["rampa/estado/secretos.md"],
+      "json_estado": ["rampa/estado/vigilancia.json"],
+      "conteos": [
+        {"archivo": "rampa/crm/pipeline.csv", "columna": "estado", "titulo": "Rampa · embudo del CRM"},
+        {"archivo": "rampa/prospectos/oportunidades.csv", "columna": "relevancia", "titulo": "Rampa · radar de ofertas públicas"},
+        {"archivo": "rampa/prospectos/empresas.csv", "columna": "estado", "titulo": "Rampa · empresas del barómetro"}
+      ],
+      "contar_archivos": [
+        {"carpeta": "rampa/pedidos/pendientes", "titulo": "Rampa · pedidos en cola"},
+        {"carpeta": "rampa/pedidos/hechos", "titulo": "Rampa · pedidos procesados"}
+      ]
+    }
+  ]
+}
