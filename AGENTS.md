@@ -13,7 +13,8 @@ Este archivo lo leen las dos IAs. `CLAUDE.md` apunta aquí.
 5. Si hace falta algo del dueño: añádelo a NEEDS_USER_ACTION.md como acción concreta (qué, dónde, cuánto tarda, para qué).
 6. Para pedir algo a la otra IA: `mensajes/para-chatgpt.md` o `mensajes/para-claude.md`. Marca lo leído con ✅.
 7. `auto/` lo genera un robot: no lo edites a mano (se sobrescribe).
-8. Proyecto nuevo: copia `proyectos/_plantilla.md`, añade una fila en STATUS.md y, si tiene repositorio, en `sync/fuentes.json`.
+8. En los repos de proyectos, los títulos de commit no llevan nombres de clientes (el robot los copia aquí).
+9. Proyecto nuevo: copia `proyectos/_plantilla.md`, añade una fila en STATUS.md y, si tiene repositorio, en `sync/fuentes.json`.
 
 ## Formato de entradas
 CHANGELOG:
