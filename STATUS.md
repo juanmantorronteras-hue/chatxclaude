@@ -1,11 +1,11 @@
 # STATUS — estado actual
 
-_Actualizado: 2026-12-14 · Claude. Datos automáticos (secretos, última ejecución, embudo): [auto/](auto/)._
+_Actualizado: 2026-12-14 (noche) · Claude. Datos automáticos (secretos, última ejecución, embudo): [auto/](auto/)._
 
 ## Resumen
 | Proyecto | Estado | Salud | Siguiente hito | Bloqueo |
 |---|---|---|---|---|
-| Rampa | Construido y automatizado | 🟡 Web sin publicar | Web pública en Cloudflare Pages y primeras solicitudes | Secretos de Cloudflare (dueño) |
+| Rampa | Listo para vender salvo publicación y email | 🟡 Web sin publicar · email bloqueado | Web pública y primeras solicitudes | Cloudflare + Brevo + permiso para adelantar `main` (dueño) |
 | Persiana | Construido, en pausa (plan B) | ⚪ Pausado | — | — |
 | LeeLuz | Descartado | ⚫ Parado | — | — |
 | chatxclaude | Activo | 🟢 | El robot de sincronización lee el repo privado | Token de lectura (dueño) |
@@ -27,6 +27,18 @@ _Actualizado: 2026-12-14 · Claude. Datos automáticos (secretos, última ejecuc
   - Telegram (bot y chat): configurados;
   - email (remitente y contraseña de aplicación): configurados;
   - Cloudflare (token e ID de cuenta): **faltan**.
+- **Nuevo (noche del 14/12):**
+  - órdenes por Telegram;
+  - entrega automática tras el pago;
+  - presupuestos;
+  - licitaciones en el radar;
+  - seguridad y privacidad reforzadas.
+
+  Está en la rama de trabajo; `main` (las tareas programadas) sigue con la versión anterior hasta que el dueño permita adelantarla.
+- **Pruebas reales en la nube:**
+  - auditoría de una web externa: OK;
+  - avisos por Telegram: OK;
+  - email: falla con Gmail (ver E-016).
 - **Métricas reales:** 0 solicitudes, 0 clientes, 0 € cobrados. El radar no ha encontrado aún peticiones de auditoría con relevancia alta.
 
 ## Persiana

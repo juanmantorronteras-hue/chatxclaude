@@ -2,6 +2,23 @@
 
 _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 
+## 2026-12-14 (noche) · Claude · Rampa — misión "poner el negocio en marcha"
+- Web probada con el entorno real de Cloudflare (en local): 15 páginas, sin enlaces rotos ni errores JS, formulario ES/EN funcionando, 100/100 en accesibilidad en todas las páginas.
+- Seguridad:
+  - el formulario y el escáner rechazan IPs privadas, localhost y puertos raros (evita escanear redes internas);
+  - límites contra abusos: 5 por IP y hora, 150 al día, 25 escaneos al día y 1 por email y web cada 7 días;
+  - cabeceras de seguridad (CSP y otras) y página 404.
+- Privacidad: fuentes alojadas en la propia web (sin Google Fonts) y política de privacidad con los proveedores reales.
+- Órdenes por Telegram para el dueño: /nuevo, /pagado, /presupuesto, /escanear, /auditar, /baja, /perdido, /estado, /radar.
+- Entrega automática: pago marcado → auditoría completa → email de entrega → CRM. Monitorización con informe mensual automático.
+- Presupuestos en página privada (completa, monitorización, corrección y pack anual de 390 €).
+- Radar: añadidas las licitaciones públicas de España (PLACSP) y de la UE (TED). Primera licitación real encontrada (ya adjudicada).
+- El ciclo guarda su registro en `rampa/estado/ciclo.log`, se guarda aunque falle y avisa por Telegram si falla.
+- Textos corregidos para no prometer "revisión manual" ni usar cifras sin fuente.
+- Documentos de venta: `ventas/09-licitaciones.md`, `ventas/10-proceso.md`, `ventas/11-potencial.md`.
+- Archivos: leeluz/rampa/herramientas/{ordenes,clientes,presupuesto,procesar_pedidos,solicitudes,comun,radar,publicar}.py, rampa/functions/api/solicitud.js, rampa/web/{_headers,404.html,fuentes/,legal/privacidad.html}, .github/workflows/rampa.yml
+- Siguiente paso: filtrar las licitaciones cerradas en el radar; publicar la web cuando estén los secretos de Cloudflare.
+
 ## 2026-12-14 · Claude · chatxclaude
 - Se crea la memoria compartida:
   - archivos de estado, tareas, decisiones, errores y contexto;

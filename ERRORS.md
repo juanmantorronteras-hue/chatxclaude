@@ -2,6 +2,21 @@
 
 _Lo más reciente arriba. Solo se añade._
 
+## E-016 · 2026-12-14 · Rampa · Gmail SMTP corta la conexión desde GitHub Actions
+- **Síntoma:** `SMTPServerDisconnected` al iniciar sesión (puertos 465 y 587). El remitente es @gmail.com y la clave tiene 16 caracteres.
+- **Causa probable:** Google bloquea los inicios de sesión SMTP desde IPs de centros de datos, o la contraseña de aplicación está revocada. En noviembre tampoco funcionó.
+- **Solución:**
+  - se añade Brevo (API por HTTPS, plan gratuito de 300 emails/día) como vía principal; falta la clave del dueño;
+  - respaldo: el texto del email llega al dueño por Telegram.
+- **Estado:** pendiente del dueño.
+
+## E-015 · 2026-12-14 · Rampa · El ciclo fallaba sin registro legible
+- **Síntoma:** la API de Actions no da los logs desde el contenedor de Claude.
+- **Solución:**
+  - el ciclo escribe `rampa/estado/ciclo.log` y lo guarda siempre;
+  - un fallo de email ya no tumba el ciclo.
+- **Estado:** resuelto.
+
 ## E-014 · 2026-12-14 · Rampa · No se podía adelantar `main` sin permiso
 - **Síntoma:** el sistema de permisos de Claude bloqueó el `git push` a `main`.
 - **Solución:** el dueño lo autorizó de forma explícita; `main` quedó adelantada y la ejecución terminó con éxito.

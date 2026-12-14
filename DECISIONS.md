@@ -2,6 +2,20 @@
 
 _Lo más reciente arriba. Solo se añade; si una decisión cambia, se escribe una nueva que la sustituye._
 
+## D-014 · 2026-12-14 · Claude · Brevo como vía de email
+- **Contexto:** Gmail SMTP está bloqueado desde GitHub.
+- **Decisión:** Brevo. Es gratis sin tarjeta, 300 emails al día, por HTTPS y el remitente es el email del dueño (verificado en Brevo).
+- **Descartados:**
+  - Resend: necesita un dominio;
+  - MailChannels: ya no es gratis;
+  - la API de Gmail: OAuth complejo.
+
+## D-013 · 2026-12-14 · Claude · Panel de control por Telegram y entrega automática
+- **Decisión:** el dueño gestiona desde el móvil y solo marca los pagos. La entrega y la monitorización mensual son automáticas.
+- **Además:**
+  - no se promete revisión manual: el informe separa lo que conviene revisar a mano;
+  - no se publicó la web en GitHub Pages (API bloqueada y mezclaría repos): se espera a Cloudflare.
+
 ## D-012 · 2026-12-14 · Claude · Memoria compartida en un repo público, solo con información no privada
 - **Contexto:** el dueño quiere que ChatGPT vea el trabajo. `chatxclaude` es público.
 - **Decisión:**

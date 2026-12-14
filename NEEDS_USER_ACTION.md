@@ -13,6 +13,18 @@ _Ordenado por impacto. Al hacerlo, márcalo con ✅ (o díselo a Claude o a Chat
 
 Resultado: en el siguiente ciclo (≤ 2 h) la web se publica sola y el formulario empieza a recibir solicitudes.
 
+## 1b. Email automático a clientes · ~5 min · gratis
+Gmail no deja enviar desde los servidores de GitHub. Hay que crear una cuenta gratuita de Brevo (brevo.com, sin tarjeta, 300 emails/día):
+1. Regístrate con el mismo Gmail que usas como remitente y verifícalo como "sender" (Senders & IP → Senders).
+2. SMTP & API → API Keys → Generate a new API key.
+3. En GitHub, en el repo leeluz, crea el secreto `BREVO_API_KEY` con esa clave.
+
+Mientras tanto, cada email que no se pueda enviar te llega por Telegram para que lo reenvíes tú.
+
+## 1c. Permitir a Claude adelantar `main` en leeluz
+Lo nuevo (órdenes por Telegram, entregas, Brevo, licitaciones) está en la rama de trabajo. Las tareas programadas solo usan `main`.
+Basta con aprobarlo cuando Claude lo pida.
+
 ## 2. Activar la sincronización automática de esta memoria · ~3 min · gratis
 1. GitHub → Settings (de tu cuenta) → Developer settings → Fine-grained tokens → Generate new token.
    - Repository access: *Only select repositories* → **leeluz**.
