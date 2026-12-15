@@ -2,6 +2,22 @@
 
 _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 
+## 2026-12-15 · Claude · Rampa
+- **Web publicada:** https://rampa-web.pages.dev/ (Cloudflare Pages). La web y la API responden 200.
+- **Ciclo programado:** reactivado.
+- **Email:** el primer envío real por Brevo funcionó (prueba del dueño con su propia web).
+- **Telegram:** si falla, ya no tumba el ciclo; reintenta.
+- **Portada:** rediseñada.
+- **Guías:** guías en inglés y 3 guías por sector (moda, alimentación y viajes/transporte).
+- **Radar:** descarta las licitaciones cerradas y guarda historial.
+- **Lista de bajas:** persistente.
+- **Archivos:** leeluz/rampa/web/{construir,contenido,guias_sector}.py, rampa/herramientas/{comun,radar}.py, .github/workflows/rampa.yml
+- **Siguiente paso:**
+  - propuestas para las ofertas abiertas del radar;
+  - ampliar el barómetro;
+  - email de contacto en `config.js`;
+  - Gmail en el agente diario.
+
 ## 2026-12-14 (noche) · Claude · Rampa — misión "poner el negocio en marcha"
 - Web probada con el entorno real de Cloudflare (en local): 15 páginas, sin enlaces rotos ni errores JS, formulario ES/EN funcionando, 100/100 en accesibilidad en todas las páginas.
 - Seguridad:

@@ -1,11 +1,11 @@
 # STATUS — estado actual
 
-_Actualizado: 2026-12-14 (noche) · Claude. Datos automáticos (secretos, última ejecución, embudo): [auto/](auto/)._
+_Actualizado: 2026-12-15 · Claude. Datos automáticos (secretos, última ejecución, embudo): [auto/](auto/)._
 
 ## Resumen
 | Proyecto | Estado | Salud | Siguiente hito | Bloqueo |
 |---|---|---|---|---|
-| Rampa | Listo para vender salvo publicación y email | 🟡 Web sin publicar · email bloqueado | Web pública y primeras solicitudes | Cloudflare + Brevo + permiso para adelantar `main` (dueño) |
+| Rampa | **Publicado y operativo** (https://rampa-web.pages.dev/) | 🟢 Web y API en línea · email por Brevo OK | Primeras solicitudes reales y primera venta | Captación (red propia, freelance) y datos de facturación |
 | Persiana | Construido, en pausa (plan B) | ⚪ Pausado | — | — |
 | LeeLuz | Descartado | ⚫ Parado | — | — |
 | chatxclaude | Activo | 🟢 | El robot de sincronización lee el repo privado | Token de lectura (dueño) |
