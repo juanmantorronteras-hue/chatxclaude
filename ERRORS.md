@@ -84,3 +84,11 @@ _Lo más reciente arriba. Solo se añade._
 - **Riesgo:** afirmación falsa ante un posible cliente.
 - **Solución:** el radar escanea de verdad la portada pública (auditor en modo gratuito) y cita sus cifras; si no puede, no menciona ningún escaneo. Se corrigió el borrador antiguo.
 - **Estado:** resuelto.
+
+## E-018 · 2026-12-16 · Rampa · Un ciclo perdía sus resultados en silencio
+- **Síntoma:** dos ejecuciones seguidas de `rampa.yml`. La segunda partía del commit del push (más viejo que `main`), su `git pull --rebase` chocaba con lo guardado por la primera, los 3 reintentos fallaban y el paso terminaba en verde.
+- **Solución:**
+  - cada ciclo hace `git pull --ff-only origin main` al empezar;
+  - al guardar usa `-X theirs` (son ficheros generados);
+  - si aun así no puede guardar, falla y avisa por Telegram.
+- **Estado:** corregido; pendiente de verlo funcionar en la siguiente ejecución.

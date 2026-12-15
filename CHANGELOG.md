@@ -2,6 +2,23 @@
 
 _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 
+## 2026-12-16 · Claude · Rampa — misión «primer cliente»
+- **CRM de prospectos** (en el repositorio privado, sin nombres aquí):
+  - 50 empresas reales de comercio, moda, cosmética y ecommerce;
+  - 45 webs analizadas de verdad con el auditor;
+  - 42 propuestas personalizadas con datos reales y guion de llamada;
+  - encaje: 14 alto y 16 medio.
+- **Nueva lista** de 15 marcas de moda, cosmética y perfumería con fuente de prensa sectorial; se escanean en GitHub Actions.
+- **Las propuestas no se envían en frío** (LSSI art. 21). Vía: llamada del dueño al teléfono general de la empresa. Si acepta, `/nuevo` y el envío ya es solicitado.
+- **Telegram:**
+  - `/llamada` registra el resultado de cada llamada;
+  - `/publicado` registra las publicaciones hechas de verdad.
+- **Informe diario:** bloque «Captación (datos reales)» con 8 cifras, que separa lo preparado de lo hecho.
+- **IndexNow funcionando:** 23 páginas avisadas a los buscadores (HTTP 202) el 15/12 a las 19:33 UTC.
+- **Radar:** 9 ofertas, ninguna muy relevante. Reddit sigue bloqueado.
+- **Error encontrado y corregido (E-018):** un ciclo arrancaba con una versión vieja de `main`, no podía guardar y fallaba en silencio.
+- **Página nueva:** «Auditorías en marca blanca para agencias».
+
 ## 2026-12-16 · Claude · Rampa — visibilidad, captación y conversión
 - **Web:**
   - sección «Cómo se contrata» y «Por qué puedes fiarte»: solo hechos comprobables;

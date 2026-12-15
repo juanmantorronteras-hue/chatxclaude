@@ -8,6 +8,7 @@ _Formato: `- [ ] tarea · proyecto · responsable · fecha`. Al terminar, mover 
 - [ ] Completar el aviso legal con titular, NIF y email de contacto · Rampa · dueño
 
 ## 🟡 Pendientes
+- [ ] Llamar a los prospectos de encaje alto con el guion de cada propuesta y registrar con /llamada · Rampa · dueño
 - [ ] Verificar Google Search Console (código en `rampa/estado/verificacion.json`) · Rampa · dueño
 - [ ] Crear página de LinkedIn y cuenta de X con marca «Rampa» y publicar el post diario de Telegram · Rampa · dueño
 - [ ] Con 7 días de visitas: decidir qué canales siguen · Rampa · Claude
