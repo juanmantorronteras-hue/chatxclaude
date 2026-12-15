@@ -23,7 +23,7 @@ _Formato: `- [ ] tarea · proyecto · responsable · fecha`. Al terminar, mover 
 - [ ] Registrar en Google Search Console el sitio, una vez publicado (gratis) · Rampa · dueño
 
 ## ✅ Hechas
-- [x] "Cómo se contrata", SEO completo, contador de visitas, calendario de contenidos y radar con escaneo real · Rampa · Claude · 2026-12-16
+- [x] "Cómo se contrata", SEO completo, contador de visitas, calendario de contenidos y radar con escaneo real · Rampa · Claude · 2026-12-15
 - [x] 2026-12-15 · Rampa · web publicada en Cloudflare, email por Brevo, ciclo programado activo, guías EN y por sector, radar sin licitaciones cerradas · Claude + dueño
 - [x] 2026-12-14 · Rampa · QA completo de la web, seguridad, privacidad, órdenes por Telegram, entregas, presupuestos, licitaciones, registro del ciclo, documentos de venta · Claude
 - [x] 2026-12-14 · chatxclaude · memoria compartida, protocolo, robot de sincronización y comprobación de secretos · Claude

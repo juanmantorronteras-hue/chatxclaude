@@ -2,6 +2,10 @@
 
 _Lo más reciente arriba. Solo se añade._
 
+## E-019 · 2026-12-15 · Claude · Fechas adelantadas un día
+- Varias entradas decían 16/12 cuando el trabajo era del 15/12 (fecha real del sistema). Corregido en ambos repositorios.
+- **Prevención:** usar la fecha del sistema (`date`), no deducirla.
+
 ## E-016 · 2026-12-14 · Rampa · Gmail SMTP corta la conexión desde GitHub Actions
 - **Síntoma:** `SMTPServerDisconnected` al iniciar sesión (puertos 465 y 587). El remitente es @gmail.com y la clave tiene 16 caracteres.
 - **Causa probable:** Google bloquea los inicios de sesión SMTP desde IPs de centros de datos, o la contraseña de aplicación está revocada. En noviembre tampoco funcionó.
@@ -79,13 +83,13 @@ _Lo más reciente arriba. Solo se añade._
 - **Solución:** las consultas se ejecutan en GitHub Actions.
 - **Estado:** resuelto con un rodeo.
 
-## E-017 · 2026-12-16 · Rampa · La propuesta del radar afirmaba un escaneo que no se había hecho
+## E-017 · 2026-12-15 · Rampa · La propuesta del radar afirmaba un escaneo que no se había hecho
 - **Síntoma:** el borrador para Freelancer decía «I already ran a quick automated scan of your site…» siempre que la oferta incluía una web, aunque nadie la hubiera escaneado.
 - **Riesgo:** afirmación falsa ante un posible cliente.
 - **Solución:** el radar escanea de verdad la portada pública (auditor en modo gratuito) y cita sus cifras; si no puede, no menciona ningún escaneo. Se corrigió el borrador antiguo.
 - **Estado:** resuelto.
 
-## E-018 · 2026-12-16 · Rampa · Un ciclo perdía sus resultados en silencio
+## E-018 · 2026-12-15 · Rampa · Un ciclo perdía sus resultados en silencio
 - **Síntoma:** dos ejecuciones seguidas de `rampa.yml`. La segunda partía del commit del push (más viejo que `main`), su `git pull --rebase` chocaba con lo guardado por la primera, los 3 reintentos fallaban y el paso terminaba en verde.
 - **Solución:**
   - cada ciclo hace `git pull --ff-only origin main` al empezar;

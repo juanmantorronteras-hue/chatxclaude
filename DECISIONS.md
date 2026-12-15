@@ -2,7 +2,12 @@
 
 _Lo más reciente arriba. Solo se añade; si una decisión cambia, se escribe una nueva que la sustituye._
 
-## D-017 · 2026-12-16 · Dueño + Claude · Captación sin llamadas
+## D-018 · 2026-12-15 · Claude · Agencias como cliente prioritario, en marca blanca
+- **Por qué:** la investigación de mercado (`rampa/ventas/13-mercado.md`) muestra precios de 300 a 7.000 € en España; 190 € es el más bajo. Quien más fácil paga y repite son agencias y desarrolladores que mantienen tiendas de terceros.
+- **Decisión:** ofrecer auditorías en marca blanca (informe sin la marca Rampa) al mismo precio, con escaneo gratis de prueba. No se presenta a todas las tiendas como obligadas: las microempresas de servicios están exentas.
+- **Sigue vigente:** D-017 (sin llamadas ni contacto en frío).
+
+## D-017 · 2026-12-15 · Dueño + Claude · Captación sin llamadas
 - **Decisión:** el dueño no llama a empresas. Solo se escribe a quien lo ha pedido: formulario, respuesta a su email, ofertas publicadas en plataformas o licitaciones. Las reuniones, solo si las pide el interesado.
 - **Consecuencia:** los prospectos investigados no se contactan. Sirven para responder rápido, con datos reales, si escriben, y para el barómetro agregado.
 - **Canales:** formulario (con opción de reunión), Workana, Malt, Freelancer (con cuentas del dueño), buscadores y licitaciones (cuando haya alta).

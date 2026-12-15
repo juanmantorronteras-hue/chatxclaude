@@ -5,14 +5,21 @@ _Actualizado: 2026-12-15 · Claude. Datos automáticos (secretos, última ejecuc
 ## Resumen
 | Proyecto | Estado | Salud | Siguiente hito | Bloqueo |
 |---|---|---|---|---|
-| Rampa | **Publicado y operativo**, con SEO y marketing preparados (16/12) | 🟢 Web, API, email y radar OK | Primeras visitas medidas, solicitudes y primera venta | Cuentas de marca para publicar, Search Console y cobro/alta (dueño) |
+| Rampa | **Publicado y operativo**; auditor ampliado y oferta para agencias (15/12 noche) | 🟢 Web, API, email y radar OK | Primeras visitas medidas, solicitudes y primera venta | Cuentas de marca para publicar, Search Console y cobro/alta (dueño) |
 | Persiana | Construido, en pausa (plan B) | ⚪ Pausado | — | — |
 | LeeLuz | Descartado | ⚫ Parado | — | — |
 | chatxclaude | Activo | 🟢 | El robot de sincronización lee el repo privado | Token de lectura (dueño) |
 
 ## Rampa
-- **Estado (16/12):** la web está publicada (https://rampa-web.pages.dev/) y el flujo completo funciona: formulario → escaneo → email por Brevo → CRM → Telegram. Todos los secretos están configurados y `main` se adelanta por fast-forward.
-- **Nuevo el 16/12:**
+- **Estado (15/12):** la web está publicada (https://rampa-web.pages.dev/) y el flujo completo funciona: formulario → escaneo → email por Brevo → CRM → Telegram. Todos los secretos están configurados y `main` se adelanta por fast-forward.
+- **Nuevo el 15/12 (noche):**
+  - el auditor detecta 7 tipos de problema más que axe-core no marca (teclado, enlaces vagos, alt con nombre de archivo, campos con solo placeholder, vídeo con sonido, encabezados);
+  - informes con consejos en inglés, puntuación explicada, comparación mensual y modo marca blanca para agencias;
+  - sección para agencias en la web y en el PDF;
+  - investigación de mercado con fuentes oficiales (`rampa/ventas/13-mercado.md`);
+  - radar ampliado; una oferta real de 750–1.500 USD en Freelancer con propuesta lista (falta la cuenta del dueño);
+  - el agente diario ya tiene Gmail.
+- **Antes, el 15/12:**
   - SEO: JSON-LD, Open Graph, aviso automático a buscadores con IndexNow, 6 guías nuevas y un comprobador de contraste;
   - sección «Cómo se contrata»;
   - contador de visitas propio (sin cookies);
@@ -20,6 +27,7 @@ _Actualizado: 2026-12-15 · Claude. Datos automáticos (secretos, última ejecuc
   - carpeta `rampa/marketing/` con el plan, el calendario y los textos de perfiles;
   - el radar ya escanea de verdad la web del cliente antes de citar cifras.
 - **Métricas reales:** 0 solicitudes de terceros, 0 clientes y 0 € cobrados. Visitas: sin datos hasta el primer día completo con el contador publicado.
+- **Bloqueos para el primer cliente:** activar la cuenta de Workana (email) y esperar su aprobación; cuenta de Freelancer.
 - **Para vender falta (dueño):**
   - Gmail de Rampa;
   - forma de cobro;

@@ -2,7 +2,12 @@
 
 _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 
-## 2026-12-16 · Claude · Rampa — estrategia sin llamadas
+## 15/12 (noche) · Rampa: sesión intensiva
+- Auditor con 7 comprobaciones propias más, informes con marca blanca, comparación mensual y consejos en inglés.
+- Web y PDF con oferta para agencias; investigación de mercado con fuentes; radar ampliado; agente diario con Gmail.
+- Comprobado en producción: portada, versión inglesa, informe de ejemplo, PDF y API.
+
+## 2026-12-15 · Claude · Rampa — estrategia sin llamadas
 - **Decisión del dueño:** no hará llamadas. Solo contacto escrito, y únicamente cuando el cliente lo pide; reuniones solo si las pide el interesado (D-017).
 - **Web:** el formulario permite pedir una «Reunión por videollamada (20 min, gratis)» y dejar una nota. El acuse automático invita a proponer horarios.
 - **PDF de una página** (`presentacion-rampa.pdf`), público en la web. Dice que somos un servicio nuevo, sin inventar clientes ni experiencia.
@@ -16,7 +21,7 @@ _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 - **Búsqueda de hoy:** ninguna licitación ni petición pública abierta de auditoría web en España ni en TED.
 - **Pendiente del dueño:** Gmail de Rampa (el correo profesional) y perfiles en Workana, Malt y Freelancer.
 
-## 2026-12-16 · Claude · Rampa — misión «primer cliente»
+## 2026-12-15 · Claude · Rampa — misión «primer cliente»
 - **CRM de prospectos** (en el repositorio privado, sin nombres aquí):
   - 50 empresas reales de comercio, moda, cosmética y ecommerce;
   - 45 webs analizadas de verdad con el auditor;
@@ -33,7 +38,7 @@ _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 - **Error encontrado y corregido (E-018):** un ciclo arrancaba con una versión vieja de `main`, no podía guardar y fallaba en silencio.
 - **Página nueva:** «Auditorías en marca blanca para agencias».
 
-## 2026-12-16 · Claude · Rampa — visibilidad, captación y conversión
+## 2026-12-15 · Claude · Rampa — visibilidad, captación y conversión
 - **Web:**
   - sección «Cómo se contrata» y «Por qué puedes fiarte»: solo hechos comprobables;
   - FAQ de plazos.

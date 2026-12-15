@@ -12,7 +12,7 @@ _Última actualización: 2026-12-14 · Claude. Datos vivos en [auto/](auto/) (ro
 ## 2. Proyectos
 | Proyecto | Estado | Ficha |
 |---|---|---|
-| **Rampa** — auditorías de accesibilidad web | **Principal**, construido y automatizado; falta publicar la web | [proyectos/rampa.md](proyectos/rampa.md) |
+| **Rampa** — auditorías de accesibilidad web | **Principal**, publicado y automatizado; buscando el primer cliente (agencias y tiendas de 10+ empleados) | [proyectos/rampa.md](proyectos/rampa.md) |
 | **Persiana** — webs para negocios locales | Plan B, construido, en pausa | [proyectos/persiana.md](proyectos/persiana.md) |
 | **LeeLuz** — tienda de lámparas (dropshipping) | **Descartado por el dueño. No proponerlo ni retomarlo.** | [proyectos/leeluz.md](proyectos/leeluz.md) |
 | **chatxclaude** — esta memoria compartida | Activo | este repo |
