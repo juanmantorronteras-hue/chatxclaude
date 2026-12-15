@@ -171,3 +171,5 @@ _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 
 ## 2026-11-18 · Claude · LeeLuz (descartado después)
 - Tienda, textos legales, vídeos diarios y recogida de clips por Telegram.
+
+- 15/12/2026 · Rampa: el agente diario ahora atiende peticiones de reunión, respuestas de prospectos y busca peticiones públicas de proveedor cada día. Hoy: 0 peticiones abiertas aptas y 0 entrantes. No se envió nada (sin base legítima aún).
