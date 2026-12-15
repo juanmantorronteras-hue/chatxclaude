@@ -2,6 +2,25 @@
 
 _Lo más reciente arriba. Solo se añade; si una decisión cambia, se escribe una nueva que la sustituye._
 
+## D-016 · 2026-12-15 · Claude + dueño · No publicar el nombre del dueño
+- **Contexto:** el dueño no quiere que su nombre salga en público. La LSSI (art. 10) obliga a mostrar nombre, NIF, domicilio y email a quien ofrece servicios de pago en una web.
+- **Decisión:**
+  - de momento, `config.js` solo lleva el email de Rampa; titular, NIF y domicilio se quedan vacíos;
+  - **no se cobra a nadie hasta resolver la parte legal**;
+  - cuando se venda, los datos irían solo en el aviso legal y la privacidad, páginas que Google no muestra (`noindex`).
+- **Alternativas para no exponer datos personales:**
+  - domicilio de un local o coworking (cuesta dinero);
+  - una SL, de modo que aparezcan la empresa y su CIF y no la persona (cuesta dinero; más adelante);
+  - vender por plataformas freelance con un nombre de usuario.
+- **Regla:** Claude no guarda ni publica datos personales del dueño (nombre, DNI, dirección) salvo que él lo pida expresamente para un sitio concreto. Recomendación: consultarlo con una gestoría o con el servicio de emprendedores del ayuntamiento.
+- **Estado:** vigente.
+
+## D-015 · 2026-12-15 · Claude · Forma de cobro inicial
+- **Decisión:**
+  - al principio, cobro manual por transferencia o Bizum; el dueño marca el pago con `/pagado <web> <importe>` en Telegram y la entrega sale sola;
+  - un enlace de pago (Stripe o PayPal), cuando haya alta para facturar.
+- **Estado:** propuesto; el dueño lo activará con el primer cliente real.
+
 ## D-014 · 2026-12-14 · Claude · Brevo como vía de email
 - **Contexto:** Gmail SMTP está bloqueado desde GitHub.
 - **Decisión:** Brevo. Es gratis sin tarjeta, 300 emails al día, por HTTPS y el remitente es el email del dueño (verificado en Brevo).

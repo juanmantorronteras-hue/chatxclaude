@@ -8,6 +8,9 @@ _Formato: `- [ ] tarea · proyecto · responsable · fecha`. Al terminar, mover 
 - [ ] Completar el aviso legal con titular, NIF y email de contacto · Rampa · dueño
 
 ## 🟡 Pendientes
+- [ ] Añadir a la web el apartado "Cómo se contrata" (pasos y formas de pago) · Rampa · Claude · esperando el sí del dueño
+- [ ] Gmail solo para Rampa, en config.js, Brevo y EMAIL_REMITENTE · Rampa · dueño
+- [ ] Decidir forma de cobro y alta para facturar antes del primer cobro · Rampa · dueño (con gestoría)
 - [ ] Primer escaneo real enviado a un solicitante · Rampa · automático · cuando la web esté publicada
 - [ ] Crear perfiles en plataformas freelance (Fiverr, Upwork, Freelancer, Malt) con los textos preparados · Rampa · dueño
 - [ ] Publicar los 3 artículos de LinkedIn preparados · Rampa · dueño (revisar antes)

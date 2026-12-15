@@ -2,7 +2,13 @@
 
 _Ordenado por impacto. Al hacerlo, márcalo con ✅ (o díselo a Claude o a ChatGPT y lo marcarán ellos)._
 
-## 1. Publicar la web de Rampa · ~5 min · gratis · DESBLOQUEA LAS VENTAS
+## 0. Para poder vender (en este orden)
+1. **Gmail solo para Rampa** (gratis, 5 min). Ponerlo como `email` en `rampa/web/config.js` (repo leeluz) y como remitente en Brevo y en el secreto `EMAIL_REMITENTE`. Así el nombre del dueño no aparece en los emails.
+2. **Forma de cobro:** de momento, transferencia o Bizum, y marcar el pago con `/pagado` en Telegram. Un enlace de pago, más adelante.
+3. **Alta para facturar** (normalmente autónomo) cuando haya un primer cliente real. Preguntar antes a una gestoría o al servicio de emprendedores del ayuntamiento (suele ser gratis).
+4. Con el alta, completar titular, NIF y domicilio en el aviso legal, o usar una de las alternativas de D-016.
+
+## 1. Publicar la web de Rampa ✅ (hecho el 15/12) · ~5 min · gratis · DESBLOQUEA LAS VENTAS
 1. Crea una cuenta gratuita en cloudflare.com. No hace falta tarjeta.
 2. Crea un token: My Profile → API Tokens → Create Token → Custom.
    - Permisos: *Account · Cloudflare Pages · Edit* y *Account · Workers KV Storage · Edit*.

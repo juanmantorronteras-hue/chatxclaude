@@ -2,6 +2,22 @@
 
 _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 
+## 2026-12-15 (noche) · Claude · Rampa — conversación con el dueño sobre datos legales y ventas
+- Se explicó qué es `config.js` (datos de contacto que muestra la web, ahora vacíos) y cómo editarlo desde el móvil en GitHub.
+- El dueño **no quiere que su nombre salga en público**. Se decidió no publicar datos personales (ver D-016).
+- Se aclaró el flujo de compra actual:
+  - el cliente puede pedir una auditoría, pero **todavía no puede pagar**;
+  - no hay forma de cobro configurada ni alta para facturar.
+- Se aclaró que **el cliente nunca ve Telegram**: es solo el canal de avisos del dueño. El cliente solo ve la web y los emails de Rampa.
+- Se detectaron 3 cosas que pueden dar desconfianza:
+  - el aviso legal muestra "[pendiente]";
+  - el remitente de los emails es el Gmail personal del dueño;
+  - la web no explica cómo se contrata y se paga.
+- Archivos: leeluz/CLAUDE.md, leeluz/rampa/NEEDS_USER_ACTION.md (notas actualizadas; sin datos personales).
+- Siguiente paso:
+  - Claude propone añadir a la web el apartado "Cómo se contrata" (pendiente de que el dueño diga que sí);
+  - el dueño crea un Gmail solo para Rampa.
+
 ## 2026-12-15 · Claude · Rampa
 - **Web publicada:** https://rampa-web.pages.dev/ (Cloudflare Pages). La web y la API responden 200.
 - **Ciclo programado:** reactivado.

@@ -116,6 +116,16 @@ Estado de secretos (solo presencia): ver [auto/leeluz/secretos.md](auto/leeluz/s
 - Dejar sus encargos o hallazgos para Claude en [mensajes/para-claude.md](mensajes/para-claude.md).
 - Si ChatGPT tiene permiso de escritura, debe seguir [AGENTS.md](AGENTS.md).
 
+## 6b. Privacidad del dueño (importante)
+- El dueño **no quiere que su nombre salga en público**. No propongas poner sus datos en la web ni en este repositorio.
+- **Situación de venta (15/12):** la web está publicada y recibe solicitudes, pero todavía no se puede cobrar. Faltan:
+  - el Gmail de Rampa;
+  - la forma de cobro;
+  - el alta para facturar.
+
+  Ver NEEDS_USER_ACTION.md, apartado 0, y DECISIONS.md, D-016.
+- **Telegram** es solo para avisos internos al dueño. Los clientes solo ven la web y los emails.
+
 ## 7. Lo que NO hay que preguntar al dueño (ya está decidido)
 - Negocio: Rampa. Persiana queda como plan B. LeeLuz está fuera.
 - Precios: los de la tabla del apartado 4.
