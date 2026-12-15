@@ -2,6 +2,12 @@
 
 _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 
+## 15/12 (22 h) · Rampa: fase de captación
+- Freelancer comprobado con su API: 0 ofertas de accesibilidad abiertas; la de 750–1.500 USD sigue abierta pero con 366 pujas y requisitos que no cumplimos.
+- Radar rápido de Freelancer en cada ciclo con aviso inmediato por Telegram (probado en Actions).
+- Material para agencias publicado: informe de ejemplo en marca blanca, PDF de colaboración con precios y plantilla de respuesta.
+- Propuestas enviadas: 0 (faltan las cuentas del dueño). Respuestas: 0.
+
 ## 15/12 (noche) · Rampa: sesión intensiva
 - Auditor con 7 comprobaciones propias más, informes con marca blanca, comparación mensual y consejos en inglés.
 - Web y PDF con oferta para agencias; investigación de mercado con fuentes; radar ampliado; agente diario con Gmail.
