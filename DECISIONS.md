@@ -2,6 +2,12 @@
 
 _Lo más reciente arriba. Solo se añade; si una decisión cambia, se escribe una nueva que la sustituye._
 
+## D-017 · 2026-12-16 · Dueño + Claude · Captación sin llamadas
+- **Decisión:** el dueño no llama a empresas. Solo se escribe a quien lo ha pedido: formulario, respuesta a su email, ofertas publicadas en plataformas o licitaciones. Las reuniones, solo si las pide el interesado.
+- **Consecuencia:** los prospectos investigados no se contactan. Sirven para responder rápido, con datos reales, si escriben, y para el barómetro agregado.
+- **Canales:** formulario (con opción de reunión), Workana, Malt, Freelancer (con cuentas del dueño), buscadores y licitaciones (cuando haya alta).
+- **Estado:** vigente.
+
 ## D-016 · 2026-12-15 · Claude + dueño · No publicar el nombre del dueño
 - **Contexto:** el dueño no quiere que su nombre salga en público. La LSSI (art. 10) obliga a mostrar nombre, NIF, domicilio y email a quien ofrece servicios de pago en una web.
 - **Decisión:**
