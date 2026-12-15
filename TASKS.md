@@ -8,7 +8,9 @@ _Formato: `- [ ] tarea · proyecto · responsable · fecha`. Al terminar, mover 
 - [ ] Completar el aviso legal con titular, NIF y email de contacto · Rampa · dueño
 
 ## 🟡 Pendientes
-- [ ] Añadir a la web el apartado "Cómo se contrata" (pasos y formas de pago) · Rampa · Claude · esperando el sí del dueño
+- [ ] Verificar Google Search Console (código en `rampa/estado/verificacion.json`) · Rampa · dueño
+- [ ] Crear página de LinkedIn y cuenta de X con marca «Rampa» y publicar el post diario de Telegram · Rampa · dueño
+- [ ] Con 7 días de visitas: decidir qué canales siguen · Rampa · Claude
 - [ ] Gmail solo para Rampa, en config.js, Brevo y EMAIL_REMITENTE · Rampa · dueño
 - [ ] Decidir forma de cobro y alta para facturar antes del primer cobro · Rampa · dueño (con gestoría)
 - [ ] Primer escaneo real enviado a un solicitante · Rampa · automático · cuando la web esté publicada
@@ -20,6 +22,7 @@ _Formato: `- [ ] tarea · proyecto · responsable · fecha`. Al terminar, mover 
 - [ ] Registrar en Google Search Console el sitio, una vez publicado (gratis) · Rampa · dueño
 
 ## ✅ Hechas
+- [x] "Cómo se contrata", SEO completo, contador de visitas, calendario de contenidos y radar con escaneo real · Rampa · Claude · 2026-12-16
 - [x] 2026-12-15 · Rampa · web publicada en Cloudflare, email por Brevo, ciclo programado activo, guías EN y por sector, radar sin licitaciones cerradas · Claude + dueño
 - [x] 2026-12-14 · Rampa · QA completo de la web, seguridad, privacidad, órdenes por Telegram, entregas, presupuestos, licitaciones, registro del ciclo, documentos de venta · Claude
 - [x] 2026-12-14 · chatxclaude · memoria compartida, protocolo, robot de sincronización y comprobación de secretos · Claude

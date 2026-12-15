@@ -78,3 +78,9 @@ _Lo más reciente arriba. Solo se añade._
 ## E-001 · 2026-12-14 · General · Overpass y Wikidata bloqueados en el contenedor de Claude
 - **Solución:** las consultas se ejecutan en GitHub Actions.
 - **Estado:** resuelto con un rodeo.
+
+## E-017 · 2026-12-16 · Rampa · La propuesta del radar afirmaba un escaneo que no se había hecho
+- **Síntoma:** el borrador para Freelancer decía «I already ran a quick automated scan of your site…» siempre que la oferta incluía una web, aunque nadie la hubiera escaneado.
+- **Riesgo:** afirmación falsa ante un posible cliente.
+- **Solución:** el radar escanea de verdad la portada pública (auditor en modo gratuito) y cita sus cifras; si no puede, no menciona ningún escaneo. Se corrigió el borrador antiguo.
+- **Estado:** resuelto.

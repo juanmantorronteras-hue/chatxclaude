@@ -2,6 +2,35 @@
 
 _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 
+## 2026-12-16 · Claude · Rampa — visibilidad, captación y conversión
+- **Web:**
+  - sección «Cómo se contrata» y «Por qué puedes fiarte»: solo hechos comprobables;
+  - FAQ de plazos.
+- **SEO:**
+  - JSON-LD (servicio, precios, FAQ, artículos y migas de pan) y Open Graph con imagen;
+  - verificación de Search Console y Bing preparada;
+  - IndexNow tras cada publicación;
+  - sitemap con fechas reales.
+- **Contenido:**
+  - 6 guías nuevas: auditoría, WCAG 2.2, EN 301 549 v4.1.1, información de accesibilidad, plataformas y overlays;
+  - comprobador de contraste gratuito;
+  - enlaces internos entre guías.
+- **Medición:** contador de visitas propio, sin cookies ni IP. El resumen diario de Telegram incluye visitas, canales y la publicación del día.
+- **Marketing:** `rampa/marketing/` con:
+  - PLAN.md;
+  - un calendario de 20 publicaciones con UTM;
+  - textos para directorios;
+  - respuestas para foros.
+- **Corrección importante:** la propuesta automática del radar afirmaba haber escaneado la web del cliente sin hacerlo. Ahora escanea de verdad, y si no puede, no lo dice (E-017).
+- **Pruebas:**
+  - 25 rutas sin fallos de axe ni errores de JS, en escritorio y móvil;
+  - formulario y contador probados en local;
+  - publicado en `main`.
+- **Búsqueda manual:** no hay licitaciones de auditoría web abiertas en España. Las ofertas de Freelancer se comprueban con el radar en Actions.
+- **Siguiente:**
+  - el dueño: Search Console, cuentas de marca y lo necesario para cobrar;
+  - Claude: ajustar canales con los datos de visitas.
+
 ## 2026-12-15 (noche) · Claude · Rampa — conversación con el dueño sobre datos legales y ventas
 - Se explicó qué es `config.js` (datos de contacto que muestra la web, ahora vacíos) y cómo editarlo desde el móvil en GitHub.
 - El dueño **no quiere que su nombre salga en público**. Se decidió no publicar datos personales (ver D-016).

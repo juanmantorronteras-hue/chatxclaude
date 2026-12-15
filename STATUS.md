@@ -5,41 +5,27 @@ _Actualizado: 2026-12-15 · Claude. Datos automáticos (secretos, última ejecuc
 ## Resumen
 | Proyecto | Estado | Salud | Siguiente hito | Bloqueo |
 |---|---|---|---|---|
-| Rampa | **Publicado y operativo** (https://rampa-web.pages.dev/) | 🟢 Web y API en línea · email por Brevo OK | Primeras solicitudes reales y primera venta | Captación (red propia, freelance) y datos de facturación |
+| Rampa | **Publicado y operativo**, con SEO y marketing preparados (16/12) | 🟢 Web, API, email y radar OK | Primeras visitas medidas, solicitudes y primera venta | Cuentas de marca para publicar, Search Console y cobro/alta (dueño) |
 | Persiana | Construido, en pausa (plan B) | ⚪ Pausado | — | — |
 | LeeLuz | Descartado | ⚫ Parado | — | — |
 | chatxclaude | Activo | 🟢 | El robot de sincronización lee el repo privado | Token de lectura (dueño) |
 
 ## Rampa
-- **Hecho:**
-  - auditor;
-  - web ES/EN;
-  - formulario con API propia;
-  - envío automático del informe gratuito;
-  - CRM;
-  - vigilancia y resumen diario;
-  - radar de ofertas;
-  - guías y barómetro;
-  - agente diario;
-  - manuales de venta.
-- **Ejecuciones en la nube:** la última, el 2026-12-14 en `main`, terminó con éxito.
-- **Secretos:**
-  - Telegram (bot y chat): configurados;
-  - email (remitente y contraseña de aplicación): configurados;
-  - Cloudflare (token e ID de cuenta): **faltan**.
-- **Nuevo (noche del 14/12):**
-  - órdenes por Telegram;
-  - entrega automática tras el pago;
-  - presupuestos;
-  - licitaciones en el radar;
-  - seguridad y privacidad reforzadas.
-
-  Está en la rama de trabajo; `main` (las tareas programadas) sigue con la versión anterior hasta que el dueño permita adelantarla.
-- **Pruebas reales en la nube:**
-  - auditoría de una web externa: OK;
-  - avisos por Telegram: OK;
-  - email: falla con Gmail (ver E-016).
-- **Métricas reales:** 0 solicitudes, 0 clientes, 0 € cobrados. El radar no ha encontrado aún peticiones de auditoría con relevancia alta.
+- **Estado (16/12):** la web está publicada (https://rampa-web.pages.dev/) y el flujo completo funciona: formulario → escaneo → email por Brevo → CRM → Telegram. Todos los secretos están configurados y `main` se adelanta por fast-forward.
+- **Nuevo el 16/12:**
+  - SEO: JSON-LD, Open Graph, aviso automático a buscadores con IndexNow, 6 guías nuevas y un comprobador de contraste;
+  - sección «Cómo se contrata»;
+  - contador de visitas propio (sin cookies);
+  - resumen diario con visitas, canales y la publicación del día;
+  - carpeta `rampa/marketing/` con el plan, el calendario y los textos de perfiles;
+  - el radar ya escanea de verdad la web del cliente antes de citar cifras.
+- **Métricas reales:** 0 solicitudes de terceros, 0 clientes y 0 € cobrados. Visitas: sin datos hasta el primer día completo con el contador publicado.
+- **Para vender falta (dueño):**
+  - Gmail de Rampa;
+  - forma de cobro;
+  - alta para facturar;
+  - cuentas de marca (LinkedIn, X) para publicar;
+  - Google Search Console.
 
 ## Persiana
 - **Construido:**
