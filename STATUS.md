@@ -27,7 +27,7 @@ _Actualizado: 2026-12-15 · Claude. Datos automáticos (secretos, última ejecuc
   - carpeta `rampa/marketing/` con el plan, el calendario y los textos de perfiles;
   - el radar ya escanea de verdad la web del cliente antes de citar cifras.
 - **Métricas reales:** 0 solicitudes de terceros, 0 clientes y 0 € cobrados. Visitas: sin datos hasta el primer día completo con el contador publicado.
-- **Bloqueos para el primer cliente:** activar la cuenta de Workana (email) y esperar su aprobación; cuenta de Freelancer.
+- **Bloqueo para el primer cliente (16/12):** enviar las 7 propuestas de Workana con Claude en Chrome; la web aún no aparece en buscadores.
 - **Para vender falta (dueño):**
   - Gmail de Rampa;
   - forma de cobro;

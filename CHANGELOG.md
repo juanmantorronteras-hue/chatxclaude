@@ -2,6 +2,12 @@
 
 _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 
+## 16/12 · Rampa: captación en Workana y agente diario
+- Agente diario: la ejecución de la mañana falló (la rutina no recibe el repositorio). Reescrito para trabajar solo con Gmail y búsquedas web; probado a mano y funciona.
+- GitHub Actions: 6 h sin ciclos programados; se añade un segundo cron en horas impares.
+- Workana: perfil aceptado (según el dueño). 7 propuestas personalizadas preparadas; 0 enviadas, porque Workana bloquea al servidor y se envían con Claude en Chrome del dueño.
+- Freelancer: unos 90 proyectos activos revisados por API; ninguno encaja. Respuestas de clientes: 0.
+
 ## 15/12 (22 h) · Rampa: fase de captación
 - Freelancer comprobado con su API: 0 ofertas de accesibilidad abiertas; la de 750–1.500 USD sigue abierta pero con 366 pujas y requisitos que no cumplimos.
 - Radar rápido de Freelancer en cada ciclo con aviso inmediato por Telegram (probado en Actions).
