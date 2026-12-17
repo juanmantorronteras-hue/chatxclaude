@@ -13,7 +13,7 @@ _Formato: `- [ ] tarea · proyecto · responsable · fecha`. Al terminar, mover 
 - [ ] Pedir cita en una gestoría o en el servicio de emprendedores del ayuntamiento (alta, IVA y facturas) · Persiana · dueño · esta semana
 - [ ] Publicar la web de Persiana: Actions → "Persiana - publicar web" → Run workflow · Persiana · dueño · tras el Gmail
 - [ ] Llamar a los 10 negocios prioritarios (guion en persiana/ventas/08) · Persiana · dueño · 18–23/12
-- [ ] Valorar la demo 3D de automoción rediseñada y probarla en Safari/Firefox y un móvil modesto · Persiana · dueño · cuando pueda
+- [ ] Abrir la demo 3D de automoción en un iPhone y un Android modesto reales (Firefox, Edge y WebKit ya probados) · Persiana · dueño · antes de enseñarla
 - [ ] Momento estrella de dental y fisio (persiana/DISENO-PREMIUM.md) · Persiana · Claude · tras visto bueno
 - [ ] Crear perfiles «Rampa» en Workana, Malt y Freelancer (gratis) para recibir y responder peticiones · Rampa · dueño
 - [ ] Verificar Google Search Console (código en `rampa/estado/verificacion.json`) · Rampa · dueño
@@ -30,6 +30,7 @@ _Formato: `- [ ] tarea · proyecto · responsable · fecha`. Al terminar, mover 
 - [ ] Registrar en Google Search Console el sitio, una vez publicado (gratis) · Rampa · dueño
 
 ## ✅ Hechas
+- [x] Persiana: demo 3D de automoción optimizada, probada en 4 navegadores y cerrada · Persiana · Claude · 2026-12-17
 - [x] Persiana: rediseño de la demo 3D de automoción · Persiana · Claude · 2026-12-17
 - [x] Persiana: investigación de diseño premium y demo estrella 3D de automoción probada · Persiana · Claude · 2026-12-17
 - [x] Persiana reactivada: auditoría con pruebas, arreglos, 16 pruebas, CRM con cobros, top 10, guiones y plan de 300 € · Persiana · Claude · 2026-12-17

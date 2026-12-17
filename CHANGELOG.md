@@ -2,6 +2,13 @@
 
 _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 
+## 2026-12-17 (noche, 2) · Claude · Persiana: demo 3D de automoción optimizada y cerrada
+- Coche optimizado (1 archivo de 1,87 MB, 147.000 triángulos, de 115 a 39 órdenes de dibujo), sin tirones al cambiar de zona
+  o color (peor tirón: de 366 a 17 ms) y nitidez adaptable. Firefox: de 17–22 a 60 fps. Página: de 3,7 a 2,6 MB.
+- Probada en Chrome, Edge, Firefox y WebKit (escritorio y móvil). Sin probar en un iPhone ni en un Android modesto reales.
+- Precios separados por origen (Córdoba, otras ciudades, estimación). 24/24 pruebas. Nada publicado. Demo cerrada.
+- Archivos: leeluz/persiana/ (web/demos/laca-detailing, herramientas/modelo-laca, DISENO-PREMIUM § 6).
+
 ## 2026-12-17 (noche) · Claude · Persiana: demo 3D de automoción rediseñada
 - Coche conceptual detallado con licencia CC BY 4.0 (sin marcas), identidad nueva, fotos con licencia gratuita, zoom y precios
   de ejemplo contrastados con fuentes públicas. 60 fps en PC; pesa ~3,5 MB sin fotos (antes 215 KB).
