@@ -2,6 +2,19 @@
 
 _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 
+## 2026-12-17 (tarde) · Claude · Persiana: demo estrella 3D
+- Nueva demo de muestra de automoción (detailing y mecánica, negocio ficticio, `noindex`):
+  - coche 3D propio modelado en código (Three.js, MIT, versión fijada; sin modelos descargados ni marcas reales);
+  - zonas tocables con servicio, precio y duración;
+  - antes/después de corrección de pintura sobre el propio coche;
+  - presupuesto al momento;
+  - respaldo sin WebGL, movimiento reducido y ficha anclada en móvil.
+- Probada en 6 tamaños (360–1920 px), con tacto y teclado. 0 errores de consola, ~215 KB, 60 fps.
+- Investigación de diseño y tecnologías gratuitas (GSAP es gratis también para uso comercial desde 2025; las animaciones por
+  scroll en CSS ya funcionan en Chrome, Safari 26 y Firefox 159) y plan para dar a cada sector un "momento estrella"
+  propio en vez de una plantilla: `persiana/DISENO-PREMIUM.md`.
+- Persiana: 21/21 pruebas. Generador intacto. No se ha publicado nada.
+
 ## 2026-12-17 · Claude · Persiana
 - Persiana reactivada como proyecto prioritario por el dueño. Objetivo: 300 € cobrados antes del 20/01/2027.
 - Auditoría con pruebas reales: web en móvil (360 y 375 px), 16 páginas sin enlaces rotos, generador (reproduce las 13 demos),
