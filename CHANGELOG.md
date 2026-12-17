@@ -2,6 +2,12 @@
 
 _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 
+## 2026-12-17 (noche) · Claude · Persiana: demo 3D de automoción rediseñada
+- Coche conceptual detallado con licencia CC BY 4.0 (sin marcas), identidad nueva, fotos con licencia gratuita, zoom y precios
+  de ejemplo contrastados con fuentes públicas. 60 fps en PC; pesa ~3,5 MB sin fotos (antes 215 KB).
+- 22/22 pruebas. Generador y Rampa sin tocar. Nada publicado.
+- Archivos: leeluz/persiana/ (web/demos/laca-detailing, DISENO-PREMIUM § 5, PRECIOS-REFERENCIA-LACA, capturas/).
+
 ## 2026-12-17 (tarde) · Claude · Persiana: demo estrella 3D
 - Nueva demo de muestra de automoción (detailing y mecánica, negocio ficticio, `noindex`):
   - coche 3D propio modelado en código (Three.js, MIT, versión fijada; sin modelos descargados ni marcas reales);

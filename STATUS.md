@@ -6,7 +6,7 @@ _Actualizado: 2026-12-17 · Claude. Datos automáticos (secretos, última ejecuc
 | Proyecto | Estado | Salud | Siguiente hito | Bloqueo |
 |---|---|---|---|---|
 | Rampa | **Publicado y operativo**; auditor ampliado y oferta para agencias (15/12 noche) | 🟢 Web, API, email y radar OK | Primeras visitas medidas, solicitudes y primera venta | Cuentas de marca para publicar, Search Console y cobro/alta (dueño) |
-| Persiana | **Reactivado como prioritario (17/12)**; auditado, listo para captar y con demo estrella 3D de automoción | 🟡 Listo salvo contacto y alta | 300 € cobrados antes del 20/01/2027 | Gmail de Persiana, confirmar llamadas (D-019) y alta para facturar (dueño) |
+| Persiana | **Reactivado como prioritario (17/12)**; auditado, listo para captar y con demo estrella 3D de automoción (rediseñada) | 🟡 Listo salvo contacto y alta | 300 € cobrados antes del 20/01/2027 | Gmail de Persiana, confirmar llamadas (D-019) y alta para facturar (dueño) |
 | LeeLuz | Descartado | ⚫ Parado | — | — |
 | chatxclaude | Activo | 🟢 | El robot de sincronización lee el repo privado | Token de lectura (dueño) |
 
