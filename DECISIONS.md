@@ -2,6 +2,15 @@
 
 _Lo más reciente arriba. Solo se añade; si una decisión cambia, se escribe una nueva que la sustituye._
 
+## D-019 · 2026-12-17 · Dueño + Claude · Persiana pasa a prioritario; captación con llamadas y visitas (pendiente de confirmar)
+- **Contexto:** el dueño reactiva Persiana para cobrar 300 € antes del 20/01/2027 y pide guiones de llamada y visita.
+  D-017 (sin llamadas) se tomó para Rampa. Persiana solo vende de forma legal con visitas, llamadas al fijo del negocio,
+  la red personal del dueño y contactos entrantes: el email o WhatsApp en frío está prohibido (LSSI art. 21).
+- **Decisión:** D-017 sigue vigente para Rampa. Para Persiana, captación por llamadas y visitas, **si el dueño lo confirma**.
+  Las demos de negocios reales no se publican hasta que el negocio dice "sí, mándamela".
+- **Alternativa si no confirma:** solo visitas, red personal (mensaje 8) y contenido; el objetivo de enero sería poco probable.
+- **Estado:** pendiente de confirmación del dueño.
+
 ## D-018 · 2026-12-15 · Claude · Agencias como cliente prioritario, en marca blanca
 - **Por qué:** la investigación de mercado (`rampa/ventas/13-mercado.md`) muestra precios de 300 a 7.000 € en España; 190 € es el más bajo. Quien más fácil paga y repite son agencias y desarrolladores que mantienen tiendas de terceros.
 - **Decisión:** ofrecer auditorías en marca blanca (informe sin la marca Rampa) al mismo precio, con escaneo gratis de prueba. No se presenta a todas las tiendas como obligadas: las microempresas de servicios están exentas.

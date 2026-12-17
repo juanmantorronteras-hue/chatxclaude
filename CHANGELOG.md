@@ -2,6 +2,20 @@
 
 _Lo más reciente arriba. Solo se añade. Formato en [AGENTS.md](AGENTS.md)._
 
+## 2026-12-17 · Claude · Persiana
+- Persiana reactivada como proyecto prioritario por el dueño. Objetivo: 300 € cobrados antes del 20/01/2027.
+- Auditoría con pruebas reales: web en móvil (360 y 375 px), 16 páginas sin enlaces rotos, generador (reproduce las 13 demos),
+  buscador probado en vivo contra OpenStreetMap, 1.059 prospectos analizados por sector.
+- Arreglado: fisios y osteópatas clasificados como estética; demos de negocios reales retiradas de la web publicable;
+  web sin afirmaciones inventadas ni precios tachados no reales; fuente del INE verificada (nota del 22/10/2026);
+  botón de cabecera en móvil; formulario sin contacto; aviso legal en las webs de clientes; año automático.
+- Añadido: 16 pruebas automáticas (pasan 16/16; con el código anterior fallan 7), CRM con respuesta y cobro,
+  10 negocios prioritarios con guion por sector, plan de 300 € y publicación manual de 1 clic con comprobaciones.
+- No se ha contactado a nadie, no se ha publicado nada y no se ha tocado Rampa.
+- Archivos: leeluz/persiana/ (STATUS, TASKS, CHANGELOG, PLAN-300, INFORME-AUDITORIA-2026-12-17, ventas/08, pruebas/),
+  leeluz/.github/workflows/persiana-web.yml
+- Siguiente paso: el dueño crea un Gmail para Persiana, confirma si hará llamadas (D-019) y empieza el 18/12.
+
 ## 16/12 · Rampa: captación en Workana y agente diario
 - Agente diario: la ejecución de la mañana falló (la rutina no recibe el repositorio). Reescrito para trabajar solo con Gmail y búsquedas web; probado a mano y funciona.
 - GitHub Actions: 6 h sin ciclos programados; se añade un segundo cron en horas impares.

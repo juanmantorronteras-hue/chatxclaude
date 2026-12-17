@@ -8,6 +8,11 @@ _Formato: `- [ ] tarea · proyecto · responsable · fecha`. Al terminar, mover 
 - [ ] Completar el aviso legal con titular, NIF y email de contacto · Rampa · dueño
 
 ## 🟡 Pendientes
+- [ ] Crear un Gmail para Persiana y ponerlo en su config.js (o decírselo a Claude) · Persiana · dueño · 2026-12-17
+- [ ] Confirmar si hará llamadas y visitas para Persiana (D-019) y decir su ciudad · Persiana · dueño · 2026-12-17
+- [ ] Pedir cita en una gestoría o en el servicio de emprendedores del ayuntamiento (alta, IVA y facturas) · Persiana · dueño · esta semana
+- [ ] Publicar la web de Persiana: Actions → "Persiana - publicar web" → Run workflow · Persiana · dueño · tras el Gmail
+- [ ] Llamar a los 10 negocios prioritarios (guion en persiana/ventas/08) · Persiana · dueño · 18–23/12
 - [ ] Crear perfiles «Rampa» en Workana, Malt y Freelancer (gratis) para recibir y responder peticiones · Rampa · dueño
 - [ ] Verificar Google Search Console (código en `rampa/estado/verificacion.json`) · Rampa · dueño
 - [ ] Crear página de LinkedIn y cuenta de X con marca «Rampa» y publicar el post diario de Telegram · Rampa · dueño
@@ -23,6 +28,7 @@ _Formato: `- [ ] tarea · proyecto · responsable · fecha`. Al terminar, mover 
 - [ ] Registrar en Google Search Console el sitio, una vez publicado (gratis) · Rampa · dueño
 
 ## ✅ Hechas
+- [x] Persiana reactivada: auditoría con pruebas, arreglos, 16 pruebas, CRM con cobros, top 10, guiones y plan de 300 € · Persiana · Claude · 2026-12-17
 - [x] "Cómo se contrata", SEO completo, contador de visitas, calendario de contenidos y radar con escaneo real · Rampa · Claude · 2026-12-15
 - [x] 2026-12-15 · Rampa · web publicada en Cloudflare, email por Brevo, ciclo programado activo, guías EN y por sector, radar sin licitaciones cerradas · Claude + dueño
 - [x] 2026-12-14 · Rampa · QA completo de la web, seguridad, privacidad, órdenes por Telegram, entregas, presupuestos, licitaciones, registro del ciclo, documentos de venta · Claude

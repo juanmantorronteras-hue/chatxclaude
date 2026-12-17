@@ -1,6 +1,6 @@
 # Persiana — webs para negocios locales
 
-- **Estado:** pausado (plan B). Todo construido; se puede reactivar.
+- **Estado:** **prioritario desde el 17/12/2026.** Objetivo: 300 € cobrados antes del 20/01/2027.
 - **Repositorio / carpeta:** `leeluz` (privado) → `persiana/`.
 - **Objetivo:** webs sencillas para negocios locales (barberías, bares, fisioterapeutas…).
 - **Precios:**
@@ -13,12 +13,15 @@
 
 - **Hecho:**
   - web comercial;
-  - 3 demos de muestra y 10 demos para prospectos reales (no indexadas, marcadas "no es la web oficial");
+  - 3 demos de muestra publicables; 10 demos de prospectos reales guardadas sin publicar hasta que el negocio diga "sí";
   - generador de demos;
   - buscador de prospectos en OpenStreetMap: 1.059 negocios entre Madrid, Sevilla, València y Málaga (datos públicos);
   - guiones de llamada y visita;
   - CRM.
-- **Por qué está en pausa:** la venta exige llamadas y visitas del dueño (no se permite WhatsApp o email en frío). Rampa es más automatizable.
+- **Auditoría del 17/12:** todo probado y 16 pruebas automáticas. Plan: `persiana/PLAN-300.md`; informe: `persiana/INFORME-AUDITORIA-2026-12-17.md`.
+- **Cómo se vende:** llamadas al fijo del negocio y visitas (D-019, pendiente de confirmar), red personal del dueño y contactos entrantes.
+  Nunca WhatsApp ni email en frío.
+- **Bloqueos:** Gmail de Persiana, alta para facturar (D-016) y confirmación de llamadas.
 - **Automatizaciones:** buscador de prospectos en GitHub Actions (al subir `persiana/prospectos/pedido.txt`).
 
-**Última actualización:** 2026-12-14 · Claude
+**Última actualización:** 2026-12-17 · Claude

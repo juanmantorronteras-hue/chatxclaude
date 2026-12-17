@@ -1,12 +1,12 @@
 # STATUS — estado actual
 
-_Actualizado: 2026-12-15 · Claude. Datos automáticos (secretos, última ejecución, embudo): [auto/](auto/)._
+_Actualizado: 2026-12-17 · Claude. Datos automáticos (secretos, última ejecución, embudo): [auto/](auto/)._
 
 ## Resumen
 | Proyecto | Estado | Salud | Siguiente hito | Bloqueo |
 |---|---|---|---|---|
 | Rampa | **Publicado y operativo**; auditor ampliado y oferta para agencias (15/12 noche) | 🟢 Web, API, email y radar OK | Primeras visitas medidas, solicitudes y primera venta | Cuentas de marca para publicar, Search Console y cobro/alta (dueño) |
-| Persiana | Construido, en pausa (plan B) | ⚪ Pausado | — | — |
+| Persiana | **Reactivado como prioritario (17/12)**; auditado y listo para captar | 🟡 Listo salvo contacto y alta | 300 € cobrados antes del 20/01/2027 | Gmail de Persiana, confirmar llamadas (D-019) y alta para facturar (dueño) |
 | LeeLuz | Descartado | ⚫ Parado | — | — |
 | chatxclaude | Activo | 🟢 | El robot de sincronización lee el repo privado | Token de lectura (dueño) |
 
@@ -42,7 +42,12 @@ _Actualizado: 2026-12-15 · Claude. Datos automáticos (secretos, última ejecuc
   - generador de demos;
   - buscador de prospectos (datos públicos de OpenStreetMap: 1.059 negocios en 4 ciudades);
   - guiones de venta.
-- En pausa desde que Rampa pasó a ser el principal. Se puede reactivar sin trabajo extra.
+- **Reactivado el 17/12/2026 como proyecto prioritario.** Objetivo: 300 € cobrados antes del 20/01/2027 (3 webs de 149 € o 1 de 390 €).
+- **Auditoría del 17/12:** todo funciona y está probado (16 pruebas automáticas). Arreglos: clasificación de sectores,
+  demos de negocios reales fuera de la web publicable, afirmaciones no verificables fuera de la web, aviso legal en webs de clientes.
+- **Preparado:** 10 negocios prioritarios (clínicas, fisios, veterinarias y talleres con teléfono fijo) en el CRM privado, con guion por sector.
+- **Métricas reales:** 0 llamadas, 0 clientes, 0 € cobrados.
+- **Bloqueos (dueño):** contacto en la web (Gmail de Persiana), confirmar llamadas y visitas (D-019), alta para facturar (D-016) y su ciudad.
 
 ## LeeLuz
 - Descartado por el dueño. Sus tareas automáticas están desactivadas y solo se pueden lanzar a mano.

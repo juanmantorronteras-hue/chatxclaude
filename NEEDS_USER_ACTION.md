@@ -2,6 +2,13 @@
 
 _Ordenado por impacto. Al hacerlo, márcalo con ✅ (o díselo a Claude o a ChatGPT y lo marcarán ellos)._
 
+## 00. Persiana: para cobrar 300 € antes del 20/01/2027 (prioritario desde el 17/12)
+1. **Gmail solo para Persiana** (gratis, 5 min): dáselo a Claude o ponlo en `persiana/web/config.js` (repo leeluz). Sin él, nadie puede escribir desde la web y no se pueden enviar demos.
+2. **Confirmar si harás llamadas y visitas para Persiana** y en qué ciudad vives (1 min). Ver D-019.
+3. **Cita con una gestoría o con el servicio de emprendedores del ayuntamiento** esta semana: alta, IVA y facturas. Sin alta no se cobra (D-016).
+4. **Publicar la web** (1 clic, tras el punto 1): GitHub → Actions → "Persiana - publicar web" → Run workflow.
+5. **Del 18 al 23/12:** llamar a los 10 negocios prioritarios con el guion `persiana/ventas/08-top10-y-guiones-por-sector.md`.
+
 ## 0. Para poder vender (en este orden)
 1. **Gmail solo para Rampa** (gratis, 5 min). Ponerlo como `email` en `rampa/web/config.js` (repo leeluz) y como remitente en Brevo y en el secreto `EMAIL_REMITENTE`. Así el nombre del dueño no aparece en los emails.
 2. **Forma de cobro:** de momento, transferencia o Bizum, y marcar el pago con `/pagado` en Telegram. Un enlace de pago, más adelante.
