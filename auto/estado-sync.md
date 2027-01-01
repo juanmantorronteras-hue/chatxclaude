@@ -1,6 +1,6 @@
 # Estado del robot de sincronización
 
-Última ejecución: **2027-01-01 07:33 UTC**
+Última ejecución: **2027-01-01 20:25 UTC**
 
 ⚠️ **Falta el secreto `SYNC_READ_TOKEN`**: no se pueden leer los repositorios privados.
 Cómo crearlo: [NEEDS_USER_ACTION.md](../NEEDS_USER_ACTION.md), punto 2.
